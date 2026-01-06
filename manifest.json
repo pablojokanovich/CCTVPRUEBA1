@@ -1,0 +1,18 @@
+
+{
+  "name": "Congress CCTV/VMIX Control",
+  "short_name": "Congress",
+  "description": "Sistema de gestión logística para eventos CCTV y VMIX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#ef4444",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2839/2839211.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
